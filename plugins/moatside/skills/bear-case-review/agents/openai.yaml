@@ -1,0 +1,4 @@
+interface:
+  display_name: "反方证据审查"
+  short_description: "从公开研究中找出最强反证，核查来源并明确哪些条件会改变判断"
+  default_prompt: "使用 $bear-case-review 审查 MiniMax 提价后仍能留住客户的判断。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究变化追踪"
+  short_description: "对照不同日期的公开研究，标出新证据、观点变化和信息缺口"
+  default_prompt: "使用 $research-changes 查看近七天英伟达研究中有哪些新证据，列出可核实的观点变化。"

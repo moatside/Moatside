@@ -1,0 +1,4 @@
+interface:
+  display_name: "市场研究简报"
+  short_description: "按公司或主题汇总已发布事件和研究，附上日期与原文链接"
+  default_prompt: "使用 $market-brief 整理本周 NVDA 和 AAPL 相关研究，说明有哪些问题仍待核实。"

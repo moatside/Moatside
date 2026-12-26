@@ -1,0 +1,4 @@
+interface:
+  display_name: "查看通知"
+  short_description: "查询个人提醒和跟踪更新，仅按要求标记选定通知为已读"
+  default_prompt: "使用 $follow-updates 汇总我的未读通知和跟踪的研究更新，保留未读状态。"

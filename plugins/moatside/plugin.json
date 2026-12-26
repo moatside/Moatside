@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "moatside",
+  "version": "3.2.0",
+  "homepage": "https://moatside.com",
+  "description": "Search published Moatside stock research, review your notifications and draft or publish posts with your permission.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Moatside",
+        "shortDescription": "Stock research with sources",
+        "longDescription": "Find published research, compare evidence and check sources on Moatside. Review unread alerts or mark selected notifications as read with separate permissions. Prepare private drafts and confirm the exact text before submitting a post for review. AI research is for information only.",
+        "category": "Finance",
+        "capabilities": [],
+        "logo": "./assets/mark.svg",
+        "composerIcon": "./assets/mark.svg",
+        "defaultPrompt": [
+          "帮我起草一篇对比两家公司的 Post，找出相关标的和话题，先给我看草稿。",
+          "最近一周三个跟踪员的判断有哪些变化，哪些资料还没查到？",
+          "对 MiniMax 提价后仍能留住客户这个判断，最强的反证是什么？"
+        ]
+      }
+    }
+  },
+  "repository": "https://github.com/moatside/Moatside"
+}

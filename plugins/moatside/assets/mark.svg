@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 1000 1000">
+  <title>Moatside</title>
+  <style>
+    @media (max-width: 23px) {
+      .star { display: none }
+      .crest { transform: translate(125px, 125px) scale(2) }
+    }
+  </style>
+  <defs>
+    <radialGradient id="bg" cx=".35" cy=".05" r="1.05">
+      <stop stop-color="#00685a"/>
+      <stop offset=".5" stop-color="#00564a"/>
+      <stop offset="1" stop-color="#003d37"/>
+    </radialGradient>
+    <linearGradient id="water" x2=".96" y2=".65">
+      <stop stop-color="#a4f1d0"/>
+      <stop offset="1" stop-color="#67dbb9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1000" rx="210" fill="url(#bg)"/>
+  <g id="emblem">
+    <g class="crest" transform="translate(187 226) scale(1.669333)">
+      <path fill="#fffbef" d="M11.5 1.5H74.5Q78.5 1.5 84.5 3.5L187.5 66 290.5 3.5Q296.5 1.5 300.5 1.5H363.5Q375 1.5 375 13V176C328.5 152 278.5 160 232 180V168a46.25 46.25 0 0 0 -92.5 0V217.5C100.5 233 49.5 237 10.5 218Q0 214 0 203V13Q0 1.5 11.5 1.5Z"/>
+      <path fill="url(#water)" d="M19.5 261.5C72 291 136.5 269.5 186.5 246C245.5 217 305 184.5 369.5 221.5C340 302.5 263 346 186.5 372.5C125 349.5 55.5 320 19.5 261.5Z"/>
+    </g>
+    <path class="star" fill="#ffc45e" transform="translate(500 200) scale(1.186047) translate(-65 -66.5)" d="M3.5 66.5C40.5 58.5 58 42.5 65 2C72 42.5 89.5 58.5 126.5 66.5C89.5 74.5 72 90.5 65 131C58 90.5 40.5 74.5 3.5 66.5Z"/>
+  </g>
+</svg>

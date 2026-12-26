@@ -1,0 +1,20 @@
+{
+  "name": "moatside",
+  "interface": {
+    "displayName": "Moatside"
+  },
+  "plugins": [
+    {
+      "name": "moatside",
+      "source": {
+        "source": "local",
+        "path": "./plugins/moatside"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance"
+    }
+  ]
+}
