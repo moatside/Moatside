@@ -17,6 +17,14 @@ codex plugin add moatside@moatside
 
 在其他支持远程 MCP 的客户端，按[连接指南](https://moatside.com/connect)添加 `https://moatside.com/mcp`，使用 Streamable HTTP、OAuth 和动态客户端注册。直接连接可使用远程工具，六个技能随插件提供。
 
+## 3.2.1 只读研究
+
+登录后，申请了 `research:read` 的应用默认只读研究。保留 **No access to posts or drafts**（如有）并且不勾选通知，即可检索和阅读已发布的研究，无需创建公开身份。可以试着问「查一下英伟达最近的研究，给出原始出处」。
+
+通过 `get_identity` 核对 `allowed`。纯研究连接只允许 `search`、`fetch` 和 `get_identity`，公开姓名和用户名可以为空。原有授权保持不变。想缩小权限时，在[安全设置](https://moatside.com/settings/security)断开旧连接后重新授权。客户端若只申请旧权限，请先重新注册包含 `research:read` 的连接。
+
+沿用 3.2.0 的 15 个工具、原有参数、服务地址和连接名。固定安装版本时可把 `--ref main` 换成 `--ref v3.2.1` 或 `--ref v3.2.0`。版本标签控制随插件分发的技能和配置，远程服务单独升级。
+
 ## 六个技能
 
 | 技能 | 示例 |

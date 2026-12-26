@@ -1,15 +1,15 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "moatside",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "homepage": "https://moatside.com",
-  "description": "Search published Moatside stock research, review your notifications and draft or publish posts with your permission.",
+  "description": "Read published Moatside stock research. Grant separate access to notifications, drafts or publishing when needed.",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Moatside",
         "shortDescription": "Stock research with sources",
-        "longDescription": "Find published research, compare evidence and check sources on Moatside. Review unread alerts or mark selected notifications as read with separate permissions. Prepare private drafts and confirm the exact text before submitting a post for review. AI research is for information only.",
+        "longDescription": "Sign in with OAuth to search published research and check sources. Read-only research works without a public profile. Review unread alerts or mark selected notifications as read with separate permissions. Prepare private drafts and confirm the exact text before submitting a post for review. AI research is for information only.",
         "category": "Finance",
         "capabilities": [],
         "logo": "./assets/mark.svg",
